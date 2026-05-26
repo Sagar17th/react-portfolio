@@ -1,16 +1,64 @@
-# React + Vite
+# Sagar Verma - React Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive personal portfolio website built using React and Vite.  
+This portfolio showcases my skills, education, projects, experience, and contact details.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 https://sagar-react-portfolio-tau-blue.vercel.app/
 
-## React Compiler
+## Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Portfolio Preview](./preview.png)
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Modern responsive UI
+- Smooth scrolling navigation
+- Hero section
+- About section
+- Skills cards
+- Education section
+- Projects section with GitHub links
+- Experience section
+- Contact buttons
+- Mobile-friendly design
+
+## Tech Stack
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Git
+- GitHub
+- Vercel
+
+## Sections
+
+- Home
+- About
+- Skills
+- Education
+- Projects
+- Experience
+- Contact
+
+## Projects Included
+
+### Hybrid AI-Based Natural Gas Demand Forecasting
+AI-based forecasting system using Python, TimesFM, XGBoost, and Scikit-learn.
+
+### Network Simulator for OSI Layers
+A Python-based simulator covering multiple OSI layers including packet transmission, routing, switching, and flow control.
+
+### MedLedger
+A blockchain-based drug verification system using SHA-256 hashing and RSA encryption.
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Sagar17th/react-portfolio.git

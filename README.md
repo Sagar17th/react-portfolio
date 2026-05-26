@@ -7,9 +7,7 @@ This portfolio showcases my skills, education, projects, experience, and contact
 
 🔗 https://sagar-react-portfolio-tau-blue.vercel.app/
 
-## Preview
 
-![Portfolio Preview](./preview.png)
 
 ## Features
 
